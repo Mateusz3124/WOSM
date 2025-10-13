@@ -58,19 +58,7 @@
     <styles xmi:type="notation:DescriptionStyle" xmi:id="_FAwz8KhBEfCe_JkIM9l0SA"/>
     <styles xmi:type="notation:FontStyle" xmi:id="_FAwz8ahBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
     <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#438"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwz8qhBEfCe_JkIM9l0SA" x="495" y="105"/>
-  </children>
-  <children xmi:type="notation:Node" xmi:id="_SrTRMKhBEfCe_JkIM9l0SA" type="2001">
-    <children xmi:type="notation:DecorationNode" xmi:id="_SrTRNKhBEfCe_JkIM9l0SA" type="5001"/>
-    <children xmi:type="notation:DecorationNode" xmi:id="_SrTRNahBEfCe_JkIM9l0SA" type="5003"/>
-    <children xmi:type="notation:BasicCompartment" xmi:id="_SrTRNqhBEfCe_JkIM9l0SA" type="7001">
-      <styles xmi:type="notation:SortingStyle" xmi:id="_SrTRN6hBEfCe_JkIM9l0SA"/>
-      <styles xmi:type="notation:FilteringStyle" xmi:id="_SrTROKhBEfCe_JkIM9l0SA"/>
-    </children>
-    <styles xmi:type="notation:DescriptionStyle" xmi:id="_SrTRMahBEfCe_JkIM9l0SA"/>
-    <styles xmi:type="notation:FontStyle" xmi:id="_SrTRMqhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
-    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#20"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SrTRM6hBEfCe_JkIM9l0SA" x="360" y="95"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwz8qhBEfCe_JkIM9l0SA" x="480" y="105"/>
   </children>
   <children xmi:type="notation:Node" xmi:id="_Nt9YAKhCEfCe_JkIM9l0SA" type="2001">
     <children xmi:type="notation:DecorationNode" xmi:id="_Nt9YBKhCEfCe_JkIM9l0SA" type="5001"/>
