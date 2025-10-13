@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usecasediagram:UseCaseDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:usecasediagram="http://usecasediagram/1.0" name="konferencja" package="5">
+  <actors id="13"/>
+  <usecases id="17"/>
+  <usecases id="30"/>
+  <usecases id="196"/>
+</usecasediagram:UseCaseDiagram>

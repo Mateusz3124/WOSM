@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:usecasediagram="http://usecasediagram/1.0" xmi:id="_AENioagzEfCe_JkIM9l0SA" type="UseCaseDiagram" name="konferencja.usecasediagram_diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_EOr_AKgzEfCe_JkIM9l0SA" type="2001" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_EOr_AqgzEfCe_JkIM9l0SA" type="5001"/>
+    <element xmi:type="usecasediagram:Actor" href="konferencja.usecasediagram#13"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EOr_AagzEfCe_JkIM9l0SA" x="388" y="331"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_UNXCMKgzEfCe_JkIM9l0SA" type="2002">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UNXCNKgzEfCe_JkIM9l0SA" type="5002"/>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_UNXCMagzEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UNXCMqgzEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="usecasediagram:UseCase" href="konferencja.usecasediagram#17"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UNXCM6gzEfCe_JkIM9l0SA" x="605" y="265"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_WQTKUKgzEfCe_JkIM9l0SA" type="2002">
+    <children xmi:type="notation:DecorationNode" xmi:id="_WQTKVKgzEfCe_JkIM9l0SA" type="5002"/>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_WQTKUagzEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_WQTKUqgzEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="usecasediagram:UseCase" href="konferencja.usecasediagram#30"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WQTKU6gzEfCe_JkIM9l0SA" x="605" y="440"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_zKfyUKg_EfCe_JkIM9l0SA" type="2002">
+    <children xmi:type="notation:DecorationNode" xmi:id="_zKfyVKg_EfCe_JkIM9l0SA" type="5002"/>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_zKfyUag_EfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_zKfyUqg_EfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="usecasediagram:UseCase" href="konferencja.usecasediagram#196"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zKfyU6g_EfCe_JkIM9l0SA" x="900" y="300"/>
+  </children>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_AENioqgzEfCe_JkIM9l0SA"/>
+  <element xmi:type="usecasediagram:UseCaseDiagram" href="konferencja.usecasediagram#/"/>
+  <edges xmi:type="notation:Edge" xmi:id="_Zbc3sKgzEfCe_JkIM9l0SA" type="4002" source="_EOr_AKgzEfCe_JkIM9l0SA" target="_UNXCMKgzEfCe_JkIM9l0SA">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_Zbc3sagzEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Zbc3sqgzEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="usecasediagram:Association" href="konferencja.usecasediagram#48"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Zbc3s6gzEfCe_JkIM9l0SA" points="[20, -9, -257, 77]$[234, -126, -43, -40]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Z6mR0KgzEfCe_JkIM9l0SA" type="4002" source="_EOr_AKgzEfCe_JkIM9l0SA" target="_WQTKUKgzEfCe_JkIM9l0SA">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_Z6mR0agzEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Z6mR0qgzEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="usecasediagram:Association" href="konferencja.usecasediagram#50"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Z6mR06gzEfCe_JkIM9l0SA" points="[20, 8, -257, -81]$[197, 129, -80, 40]"/>
+  </edges>
+</notation:Diagram>

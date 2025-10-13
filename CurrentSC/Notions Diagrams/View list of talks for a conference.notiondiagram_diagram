@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:notiondiagram="http://notiondiagram/1.0" xmi:id="_EyLlQKhBEfCe_JkIM9l0SA" type="NotionDiagram" name="View list of talks for a conference.notiondiagram_diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Node" xmi:id="_FAwMwKhBEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwMxKhBEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz0KhBEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_FAwz0ahBEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_FAwz0qhBEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_FAwz06hBEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_FAwMwahBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FAwMwqhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#75"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwMw6hBEfCe_JkIM9l0SA" x="125" y="95"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_FAwz1KhBEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz2KhBEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz2ahBEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_FAwz2qhBEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_FAwz26hBEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_FAwz3KhBEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_FAwz1ahBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FAwz1qhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#228"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwz16hBEfCe_JkIM9l0SA" x="5" y="235"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_FAwz3ahBEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz4ahBEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz4qhBEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_FAwz46hBEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_FAwz5KhBEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_FAwz5ahBEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_FAwz3qhBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FAwz36hBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#363"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwz4KhBEfCe_JkIM9l0SA" x="135" y="345"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_FAwz5qhBEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz6qhBEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz66hBEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_FAwz7KhBEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_FAwz7ahBEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_FAwz7qhBEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_FAwz56hBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FAwz6KhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#219"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwz6ahBEfCe_JkIM9l0SA" x="245" y="250"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_FAwz76hBEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz86hBEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FAwz9KhBEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_FAwz9ahBEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_FAwz9qhBEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_FAwz96hBEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_FAwz8KhBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FAwz8ahBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#438"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FAwz8qhBEfCe_JkIM9l0SA" x="495" y="105"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_SrTRMKhBEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_SrTRNKhBEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_SrTRNahBEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_SrTRNqhBEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_SrTRN6hBEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_SrTROKhBEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_SrTRMahBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_SrTRMqhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#20"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SrTRM6hBEfCe_JkIM9l0SA" x="360" y="95"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_Nt9YAKhCEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Nt9YBKhCEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Nt9YBahCEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_Nt9YBqhCEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_Nt9YB6hCEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_Nt9YCKhCEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_Nt9YAahCEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Nt9YAqhCEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#39"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Nt9YA6hCEfCe_JkIM9l0SA" x="505" y="195"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_SDkGUKhCEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_SDkGVKhCEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_SDkGVahCEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_SDkGVqhCEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_SDkGV6hCEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_SDkGWKhCEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_SDkGUahCEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_SDkGUqhCEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#488"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SDkGU6hCEfCe_JkIM9l0SA" x="490" y="330"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_sc-qEKhCEfCe_JkIM9l0SA" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_sc_RIKhCEfCe_JkIM9l0SA" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_sc_RIahCEfCe_JkIM9l0SA" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_sc_RIqhCEfCe_JkIM9l0SA" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_sc_RI6hCEfCe_JkIM9l0SA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_sc_RJKhCEfCe_JkIM9l0SA"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_sc-qEahCEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_sc-qEqhCEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="View list of talks for a conference.notiondiagram#510"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sc-qE6hCEfCe_JkIM9l0SA" x="621" y="272"/>
+  </children>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_EyLlQahBEfCe_JkIM9l0SA"/>
+  <element xmi:type="notiondiagram:NotionDiagram" href="View list of talks for a conference.notiondiagram#/"/>
+  <edges xmi:type="notation:Edge" xmi:id="_FA1sUKhBEfCe_JkIM9l0SA" type="4003" source="_FAwMwKhBEfCe_JkIM9l0SA" target="_FAwz1KhBEfCe_JkIM9l0SA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA2TYKhBEfCe_JkIM9l0SA" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA2TYahBEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA2TYqhBEfCe_JkIM9l0SA" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA2TY6hBEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA2TZKhBEfCe_JkIM9l0SA" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA2TZahBEfCe_JkIM9l0SA" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_FA1sUahBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FA1sUqhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="View list of talks for a conference.notiondiagram#175"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FA1sU6hBEfCe_JkIM9l0SA" points="[0, 0, 105, -60]$[-105, 60, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FBBSgqhBEfCe_JkIM9l0SA" id="(0.20512820512820512,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FBBSg6hBEfCe_JkIM9l0SA" id="(0.4915254237288136,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_FA26cKhBEfCe_JkIM9l0SA" type="4003" source="_FAwMwKhBEfCe_JkIM9l0SA" target="_FAwz5qhBEfCe_JkIM9l0SA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA26dKhBEfCe_JkIM9l0SA" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA26dahBEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA26dqhBEfCe_JkIM9l0SA" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA26d6hBEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA26eKhBEfCe_JkIM9l0SA" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA26eahBEfCe_JkIM9l0SA" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_FA26cahBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FA26cqhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="View list of talks for a conference.notiondiagram#179"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FA26c6hBEfCe_JkIM9l0SA" points="[0, 0, 0, -60]$[0, 60, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FBBSgKhBEfCe_JkIM9l0SA" id="(0.9615384615384616,0.725)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FBBSgahBEfCe_JkIM9l0SA" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_FA4IkKhBEfCe_JkIM9l0SA" type="4003" source="_FAwMwKhBEfCe_JkIM9l0SA" target="_FAwz3ahBEfCe_JkIM9l0SA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA4IlKhBEfCe_JkIM9l0SA" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA4IlahBEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA4IlqhBEfCe_JkIM9l0SA" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA4Il6hBEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_FA4ImKhBEfCe_JkIM9l0SA" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_FA4voKhBEfCe_JkIM9l0SA" x="2" y="3"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_FA4IkahBEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_FA4IkqhBEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="View list of talks for a conference.notiondiagram#181"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FA4Ik6hBEfCe_JkIM9l0SA" points="[-1, 0, 0, -160]$[-1, 160, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FBB5k6hBEfCe_JkIM9l0SA" id="(0.7051282051282052,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FBB5lKhBEfCe_JkIM9l0SA" id="(0.75,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_RV6WIKhCEfCe_JkIM9l0SA" type="4003" source="_Nt9YAKhCEfCe_JkIM9l0SA" target="_FAwz76hBEfCe_JkIM9l0SA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_RV69MKhCEfCe_JkIM9l0SA" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_RV69MahCEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_RV69MqhCEfCe_JkIM9l0SA" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_RV69M6hCEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_RV69NKhCEfCe_JkIM9l0SA" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_RV69NahCEfCe_JkIM9l0SA" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_RV6WIahCEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_RV6WIqhCEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="View list of talks for a conference.notiondiagram#486"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_RV6WI6hCEfCe_JkIM9l0SA" points="[-2, -30, 10, 129]$[-11, -165, 1, -6]"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RV8LUKhCEfCe_JkIM9l0SA" id="(0.4827586206896552,0.1)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_TWgU4KhCEfCe_JkIM9l0SA" type="4003" source="_Nt9YAKhCEfCe_JkIM9l0SA" target="_SDkGUKhCEfCe_JkIM9l0SA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_TWg786hCEfCe_JkIM9l0SA" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_TWg79KhCEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_TWg79ahCEfCe_JkIM9l0SA" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_TWg79qhCEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_TWg796hCEfCe_JkIM9l0SA" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_TWg7-KhCEfCe_JkIM9l0SA" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_TWg78KhCEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_TWg78ahCEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="View list of talks for a conference.notiondiagram#489"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_TWg78qhCEfCe_JkIM9l0SA" points="[6, 48, -7, -143]$[6, 161, -7, -30]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_TWiKEKhCEfCe_JkIM9l0SA" id="(0.275,0.2)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_t9NGsKhCEfCe_JkIM9l0SA" type="4003" source="_Nt9YAKhCEfCe_JkIM9l0SA" target="_sc-qEKhCEfCe_JkIM9l0SA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_t9NGtKhCEfCe_JkIM9l0SA" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_t9NGtahCEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_t9NGtqhCEfCe_JkIM9l0SA" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_t9NGt6hCEfCe_JkIM9l0SA" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_t9NGuKhCEfCe_JkIM9l0SA" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_t9NGuahCEfCe_JkIM9l0SA" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_t9NGsahCEfCe_JkIM9l0SA"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_t9NGsqhCEfCe_JkIM9l0SA" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="View list of talks for a conference.notiondiagram#520"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t9NGs6hCEfCe_JkIM9l0SA" points="[31, 23, -152, -111]$[150, 104, -33, -30]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t9OU0KhCEfCe_JkIM9l0SA" id="(0.475,0.2)"/>
+  </edges>
+</notation:Diagram>
