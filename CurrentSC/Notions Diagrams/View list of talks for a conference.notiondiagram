@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <notiondiagram:NotionDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notiondiagram="http://notiondiagram/1.0" Name="View list of talks for a conference" Package="7">
-  <Notions Id="75"/>
-  <Notions Id="228"/>
-  <Notions Id="363"/>
-  <Notions Id="219"/>
   <Notions Id="438"/>
   <Notions Id="39"/>
   <Notions Id="488"/>
   <Notions Id="510"/>
+  <Notions Id="336"/>
 </notiondiagram:NotionDiagram>
