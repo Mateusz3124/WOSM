@@ -1,5 +1,4 @@
 package app.presenter;
-
 import nextapp.echo.app.ApplicationInstance;
 import nextapp.echo.webcontainer.WebContainerServlet;
 import org.springframework.web.context.WebApplicationContext;
@@ -7,9 +6,9 @@ import org.springframework.web.context.support.WebApplicationContextUtils;
 import app.view.ViewImpl;
 
 /**
- * @author HomePC
+ * @author vizi
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 00:23:09
  */
 public class MainApplicationServlet extends WebContainerServlet {
 

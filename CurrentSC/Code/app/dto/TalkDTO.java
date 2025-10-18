@@ -1,10 +1,9 @@
 package app.dto;
 
-
 /**
- * @author HomePC
+ * @author vizi
  * @version 1.0
- * @created 14-paü-2025 21:35:41
+ * @created 19-paü-2025 00:23:09
  */
 public class TalkDTO {
 
@@ -27,8 +26,8 @@ public class TalkDTO {
 
 	/**
 	 * 
-	 * @param talkID    redseeds_uid8799549853406329225-377604030679602924-
-	 * 1280168573146901651-9062391647806249809redseeds_uid
+	 * @param talkID    redseeds_uid2478790071950903749--5995031113107491873--
+	 * 8832348615266527697-9209123948743534701redseeds_uid
 	 */
 	public void setTalkID(Long talkID){
 		this.talkID = talkID;

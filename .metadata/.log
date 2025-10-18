@@ -1,0 +1,69 @@
+!SESSION 2025-10-18 22:07:40.747 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.7.0_07
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY org.eclipse.ui 4 4 2025-10-18 22:07:59.575
+!MESSAGE Plug-in 'eu.redset.transformation.manager' contributed an invalid Menu Extension (Path: 'redseeds.menu' is invalid): eu.redset.transformation.ui.actions.RunTransformation
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:08:00.835
+!MESSAGE Startup
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:08:00.948
+!MESSAGE Reading projects in workspace
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:08:00.949
+!MESSAGE Reading projects finished
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:08:01.017
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:08:01.018
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:08:01.018
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:08:01.130
+!MESSAGE Connected successfully
+!SESSION 2025-10-18 22:09:01.590 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.7.0_07
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY org.eclipse.ui 4 4 2025-10-18 22:09:06.530
+!MESSAGE Plug-in 'eu.redset.transformation.manager' contributed an invalid Menu Extension (Path: 'redseeds.menu' is invalid): eu.redset.transformation.ui.actions.RunTransformation
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:09:06.775
+!MESSAGE Startup
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:09:06.851
+!MESSAGE Reading projects in workspace
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:09:06.852
+!MESSAGE Reading projects finished
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:09:06.906
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:09:06.907
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:09:06.907
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:09:06.986
+!MESSAGE Connected successfully
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:10:28.805
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:10:33.652
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:10:33.653
+!MESSAGE Connected successfully

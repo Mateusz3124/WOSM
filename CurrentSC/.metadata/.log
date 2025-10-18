@@ -1,0 +1,102 @@
+!SESSION 2025-10-18 22:08:30.394 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.7.0_07
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY org.eclipse.ui 4 4 2025-10-18 22:08:39.697
+!MESSAGE Plug-in 'eu.redset.transformation.manager' contributed an invalid Menu Extension (Path: 'redseeds.menu' is invalid): eu.redset.transformation.ui.actions.RunTransformation
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:08:40.198
+!MESSAGE Startup
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:08:40.259
+!MESSAGE Reading projects in workspace
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:08:40.260
+!MESSAGE Reading projects finished
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:08:40.354
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.common 2 0 2025-10-18 22:08:40.355
+!MESSAGE File jgwnl.properties not found. Using the default JGWNL host.
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:08:40.355
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:08:40.387
+!MESSAGE Connected successfully
+!SESSION 2025-10-18 22:10:45.505 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.7.0_07
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86 -data C:\Users\vizi\Desktop\LABY u RYBY\WOSM\CurrentSC
+
+!ENTRY org.eclipse.ui 4 4 2025-10-18 22:10:47.403
+!MESSAGE Plug-in 'eu.redset.transformation.manager' contributed an invalid Menu Extension (Path: 'redseeds.menu' is invalid): eu.redset.transformation.ui.actions.RunTransformation
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:10:47.646
+!MESSAGE Startup
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:10:47.728
+!MESSAGE Reading projects in workspace
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:10:47.729
+!MESSAGE Reading projects finished
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:10:47.813
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:10:47.845
+!MESSAGE Connected successfully
+!SESSION 2025-10-18 22:11:08.777 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.7.0_07
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY org.eclipse.ui 4 4 2025-10-18 22:11:33.019
+!MESSAGE Plug-in 'eu.redset.transformation.manager' contributed an invalid Menu Extension (Path: 'redseeds.menu' is invalid): eu.redset.transformation.ui.actions.RunTransformation
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:11:33.246
+!MESSAGE Startup
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:11:33.311
+!MESSAGE Reading projects in workspace
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-18 22:11:33.312
+!MESSAGE Reading projects finished
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:11:33.414
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-18 22:11:33.445
+!MESSAGE Connected successfully
+!SESSION 2025-10-19 00:08:18.795 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.7.0_07
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY org.eclipse.ui 4 4 2025-10-19 00:08:26.032
+!MESSAGE Plug-in 'eu.redset.transformation.manager' contributed an invalid Menu Extension (Path: 'redseeds.menu' is invalid): eu.redset.transformation.ui.actions.RunTransformation
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-19 00:08:27.191
+!MESSAGE Startup
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-19 00:08:27.222
+!MESSAGE Reading projects in workspace
+
+!ENTRY eu.redseeds.sc.current.repository 1 0 2025-10-19 00:08:27.227
+!MESSAGE Reading projects finished
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-19 00:08:27.361
+!MESSAGE Connecting to the JGWNL server rmi://127.0.0.1/JGWNL
+
+!ENTRY eu.redseeds.sc.terminology.model 1 0 2025-10-19 00:08:27.422
+!MESSAGE Connected successfully
