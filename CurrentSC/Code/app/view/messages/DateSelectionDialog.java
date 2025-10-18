@@ -1,5 +1,4 @@
 package app.view.messages;
-
 import nextapp.echo.app.Button;
 import nextapp.echo.extras.app.CalendarSelect;
 import nextapp.echo.app.Column;
@@ -11,9 +10,9 @@ import nextapp.echo.app.Extent;
 import nextapp.echo.app.Insets;
 
 /**
- * @author HomePC
+ * @author vizi
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 00:23:09
  */
 public class DateSelectionDialog extends WindowPane implements ActionListener {
 
@@ -60,8 +59,8 @@ public class DateSelectionDialog extends WindowPane implements ActionListener {
 
 	/**
 	 * 
-	 * @param e    redseeds_uid3166120556714100559-7027986647965312324-
-	 * 8304017804863092594-269870381172363583redseeds_uid
+	 * @param e    redseeds_uid8649066549743389890--1819562541840426645-
+	 * 2874171552644781615-7642409325931605545redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 		if (e.getActionCommand().equals("_selectButton")) {

@@ -1,11 +1,10 @@
 package app.dto;
-
 import java.util.Date;
 
 /**
- * @author HomePC
+ * @author vizi
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 00:23:09
  */
 public class ConferenceDetailsDTO {
 
@@ -40,8 +39,8 @@ public class ConferenceDetailsDTO {
 
 	/**
 	 * 
-	 * @param conferenceID    redseeds_uid-6141821967360087873--29386883990226643--
-	 * 8436342827467291333--2562330608755093544redseeds_uid
+	 * @param conferenceID    redseeds_uid1756143958056061477--6777640972083664138-
+	 * 1848133411711577061-142973410210088541redseeds_uid
 	 */
 	public void setConferenceID(Long conferenceID){
 		this.conferenceID = conferenceID;
@@ -50,8 +49,8 @@ public class ConferenceDetailsDTO {
 
 	/**
 	 * 
-	 * @param conferencetime    redseeds_uid-59352874310724064-3679301681340081475-
-	 * 938461279723318794-8248630875735063139redseeds_uid
+	 * @param conferencetime    redseeds_uid7544892142199696575--7929428993883181813--
+	 * 478985406547526910-3754326333180014228redseeds_uid
 	 */
 	public void setConferencetime(Date conferencetime){
 		this.conferencetime = conferencetime;
@@ -60,8 +59,8 @@ public class ConferenceDetailsDTO {
 
 	/**
 	 * 
-	 * @param conferenecename    redseeds_uid7170279808328446399-9061251228846971665--
-	 * 1872153252303036069--8585201712359465689redseeds_uid
+	 * @param conferenecename    redseeds_uid360146762496177647-7071673614263981087--
+	 * 87165920768063741--5649763656602544198redseeds_uid
 	 */
 	public void setConferenecename(String conferenecename){
 		this.conferenecename = conferenecename;

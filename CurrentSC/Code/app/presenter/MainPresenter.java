@@ -1,19 +1,16 @@
 package app.presenter;
-
 import org.springframework.beans.factory.BeanFactory;
 import org.springframework.beans.factory.BeanFactoryAware;
 import org.springframework.beans.BeansException;
 
 /**
- * @author HomePC
+ * @author vizi
  * @version 1.0
- * @created 14-paü-2025 21:35:41
+ * @created 19-paü-2025 00:23:09
  */
 public class MainPresenter implements BeanFactoryAware {
 
 	private BeanFactory beanFactory;
-	private ViewConferenceListPresenter viewConferenceListPresenter;
-	private AddConferencePresenter addConferencePresenter;
 
 	public MainPresenter(){
 
@@ -23,20 +20,10 @@ public class MainPresenter implements BeanFactoryAware {
 
 	}
 
-	public void invokeAddConference(){
-		addConferencePresenter = (AddConferencePresenter) beanFactory.getBean(addConferencePresenter);
-		addConferencePresenter.invoke(null);
-	}
-
-	public void invokeViewConferenceList(){
-		viewConferenceListPresenter = (ViewConferenceListPresenter) beanFactory.getBean(viewConferenceListPresenter);
-		viewConferenceListPresenter.invoke(null);
-	}
-
 	/**
 	 * 
-	 * @param beanFactory    redseeds_uid3248432738557321007-6549369506182135149-
-	 * 8303893829911654016-140911141869340582redseeds_uid
+	 * @param beanFactory    redseeds_uid6582342876841142117--4346466930260967279--
+	 * 3428239294652177621--876990194497539956redseeds_uid
 	 */
 	public void setBeanFactory(BeanFactory beanFactory){
 		this.beanFactory = beanFactory;
