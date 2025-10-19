@@ -9,9 +9,9 @@ import org.springframework.beans.BeansException;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:55
  */
-public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConferencePresenter AddConferencePresenter ViewConferenceListPresenter implements BeanFactoryAware {
+public abstract class AbstractUseCasePresenter extends ViewConferenceListPresenter EditTalkPresenter AddConferencePresenter ViewListOfTalksForAConferencePresenter AddTalkPresenter ShowTalksDetailsPresenter implements BeanFactoryAware {
 
 	protected BeanFactory beanFactory;
 	private AbstractUseCasePresenter invokingPresenter = null;
@@ -61,8 +61,8 @@ public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConfer
 
 	/**
 	 * 
-	 * @param invokingPresenter    redseeds_uid1251663116030026965-3503068774076401958-
-	 * 5414118119873279014--8132944213818537862redseeds_uid
+	 * @param invokingPresenter    redseeds_uid-317590208844944090-5566753925774274717-
+	 * 1997863596235164201-3281916184791581488redseeds_uid
 	 */
 	public void invoke(AbstractUseCasePresenter invokingPresenter){
 		this.invokingPresenter = invokingPresenter;
@@ -85,8 +85,8 @@ public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConfer
 
 	/**
 	 * 
-	 * @param result    redseeds_uid390273911790816656--3279986481161575271-
-	 * 3009512308920300392-6069049852444672961redseeds_uid
+	 * @param result    redseeds_uid3917190803120535312-1731347994406041966--
+	 * 6849156000187446333--7445622612833743306redseeds_uid
 	 */
 	public void resumeUseCase(int result){
 
@@ -94,8 +94,8 @@ public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConfer
 
 	/**
 	 * 
-	 * @param beanFactory    redseeds_uid7503735660526058301-8950588326167214362-
-	 * 6498766203323117466-6976863844026609433redseeds_uid
+	 * @param beanFactory    redseeds_uid-763734107350451459-4940858134531684942-
+	 * 4651795172580108510-3710140055267433301redseeds_uid
 	 */
 	public void setBeanFactory(BeanFactory beanFactory){
 		this.beanFactory = beanFactory;
@@ -103,8 +103,8 @@ public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConfer
 
 	/**
 	 * 
-	 * @param resumeId    redseeds_uid5926602651447886616--5539453846170195170--
-	 * 3947120107950566577--3109872304059245568redseeds_uid
+	 * @param resumeId    redseeds_uid-4609288394674864460-2326690393299673721--
+	 * 6535203220917708677--258757621462915339redseeds_uid
 	 */
 	public void setResumeId(int resumeId){
 		this.resumeId = resumeId;
@@ -112,8 +112,8 @@ public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConfer
 
 	/**
 	 * 
-	 * @param useCaseResult    redseeds_uid3396852673844096712-1719641099954046184-
-	 * 9177147120086647339-2927047874630281556redseeds_uid
+	 * @param useCaseResult    redseeds_uid7053786887870212718-7669539204647606901--
+	 * 79865986126087747--4290868509589628877redseeds_uid
 	 */
 	public void setUseCaseResult(int useCaseResult){
 		this.useCaseResult = useCaseResult;
@@ -121,8 +121,8 @@ public abstract class AbstractUseCasePresenter extends ViewListOfTalksForAConfer
 
 	/**
 	 * 
-	 * @param view    redseeds_uid425785020444426841--2834395358441307955-
-	 * 5938366840235223818-2093589675409194437redseeds_uid
+	 * @param view    redseeds_uid-8993708501502729665--8312342776055423564-
+	 * 1822363792863165150-6130582439569137081redseeds_uid
 	 */
 	public void setView(IView view){
 		this.view = view;

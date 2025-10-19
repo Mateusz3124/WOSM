@@ -13,7 +13,7 @@ import nextapp.echo.app.Insets;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:56
  */
 public class InproperInputMessage extends WindowPane implements ActionListener {
 
@@ -32,8 +32,8 @@ public class InproperInputMessage extends WindowPane implements ActionListener {
 
 	/**
 	 * 
-	 * @param labels    redseeds_uid3539394612263063049--2412833436861924854-
-	 * 872618604756303090--8455993739584854890redseeds_uid
+	 * @param labels    redseeds_uid4817875087038737318--3488631576344860346--
+	 * 2110527672216816917--5497092883806428008redseeds_uid
 	 */
 	public InproperInputMessage(ResourceBundle labels){
 	
@@ -69,8 +69,8 @@ public class InproperInputMessage extends WindowPane implements ActionListener {
 
 	/**
 	 * 
-	 * @param e    redseeds_uid3070376710530872414--2993795383594914487-
-	 * 3683847157376211227-3264478330839187915redseeds_uid
+	 * @param e    redseeds_uid-6343858619354865225-8807774248438287078--
+	 * 5732328336605254593--4292584790468137874redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 

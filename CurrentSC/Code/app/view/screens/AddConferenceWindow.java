@@ -14,17 +14,17 @@ import nextapp.echo.app.event.WindowPaneEvent;
 import nextapp.echo.app.event.ActionListener;
 import nextapp.echo.app.event.WindowPaneListener;
 import nextapp.echo.app.ContentPane;
-import nextapp.echo.app.Extent;
-import nextapp.echo.app.Insets;
-import nextapp.echo.app.Color;
 import nextapp.echo.app.FillImage;
 import nextapp.echo.app.ResourceImageReference;
 import nextapp.echo.app.Alignment;
+import nextapp.echo.app.Extent;
+import nextapp.echo.app.Insets;
+import nextapp.echo.app.Color;
 
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:56
  */
 public class AddConferenceWindow extends ContentPane implements ActionListener, WindowPaneListener {
 
@@ -52,10 +52,10 @@ public class AddConferenceWindow extends ContentPane implements ActionListener, 
 
 	/**
 	 * 
-	 * @param presenter    redseeds_uid1514404038533172435--2145246489698467697--
-	 * 3283000629540341354--8720872778056447753redseeds_uid
-	 * @param labels    redseeds_uid852342929723633044-6497492193569842209--
-	 * 2831669536328812180-588721523002879963redseeds_uid
+	 * @param presenter    redseeds_uid441786747819031422-6224386748370227032-
+	 * 2771239439395564114--1549144075002767949redseeds_uid
+	 * @param labels    redseeds_uid440963089288222278--2811076009509206601-
+	 * 2348823210664639745-467178328502954861redseeds_uid
 	 */
 	public AddConferenceWindow(AddConferencePresenter presenter, ResourceBundle labels){
 	
@@ -90,8 +90,8 @@ public class AddConferenceWindow extends ContentPane implements ActionListener, 
 
 	/**
 	 * 
-	 * @param e    redseeds_uid2785996256701506814-3401020012679425458-
-	 * 1898935530256092579--366559337348164644redseeds_uid
+	 * @param e    redseeds_uid6035581274240806922--7170292010160833358--
+	 * 2040612236548318460--8613966783512818406redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 	
@@ -176,8 +176,8 @@ public class AddConferenceWindow extends ContentPane implements ActionListener, 
 
 	/**
 	 * 
-	 * @param e    redseeds_uid5907048481454539065-5000053602561975060--
-	 * 382284449850535011--4999068187487056896redseeds_uid
+	 * @param e    redseeds_uid-5482357926499937704--5306983483346072229--
+	 * 5847196271383982963--1547536185563671161redseeds_uid
 	 */
 	public void windowPaneClosing(WindowPaneEvent e){
 

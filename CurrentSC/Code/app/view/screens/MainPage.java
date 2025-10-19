@@ -12,7 +12,7 @@ import nextapp.echo.app.Insets;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:57
  */
 public class MainPage extends ContentPane implements ActionListener {
 
@@ -31,8 +31,8 @@ public class MainPage extends ContentPane implements ActionListener {
 
 	/**
 	 * 
-	 * @param presenter    redseeds_uid6173795161461441918-6161992390093108263--
-	 * 8129354092763944458-1628460412248146989redseeds_uid
+	 * @param presenter    redseeds_uid-4400381059572101596--1818082615702086839--
+	 * 5461533093374692538-4266753263129791683redseeds_uid
 	 */
 	public MainPage(MainPresenter presenter){
 		super();
@@ -52,8 +52,8 @@ public class MainPage extends ContentPane implements ActionListener {
 
 	/**
 	 * 
-	 * @param e    redseeds_uid-4824807849933281760--6807593049329749910--
-	 * 6053845653923505702--349544615485799255redseeds_uid
+	 * @param e    redseeds_uid6571670256460716265--6281475944604571314-
+	 * 7895436516743899011--2174365700086201574redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 	

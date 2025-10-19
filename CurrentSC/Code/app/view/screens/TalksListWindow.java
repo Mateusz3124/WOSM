@@ -27,16 +27,19 @@ import java.util.List;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:41
+ * @created 19-paü-2025 02:00:58
  */
 public class TalksListWindow extends ContentPane implements ActionListener, WindowPaneListener {
 
 	private Button _closeButton;
+	private Button addTalkButtonButton;
 	private Column column;
+	private Button editTalkButtonButton;
 	private Grid grid;
 	private GridLayoutData gridLayout;
 	private ResourceBundle labels;
 	private ViewListOfTalksForAConferencePresenter presenter;
+	private Button showTalksDetailsButtonButton;
 	private List<TalksListItemDTO> talksListDTO = null;
 	private Label talksListHeaderLabel;
 	private DefaultListSelectionModel talksListSelectionModel;
@@ -53,10 +56,10 @@ public class TalksListWindow extends ContentPane implements ActionListener, Wind
 
 	/**
 	 * 
-	 * @param presenter    redseeds_uid7581334807108039358-2539030875540667157-
-	 * 4185041676525027921-8529057371500949562redseeds_uid
-	 * @param labels    redseeds_uid5073193093005460322--5547103854618295928--
-	 * 5478703555766457532--8852102224107330647redseeds_uid
+	 * @param presenter    redseeds_uid5696604533025386917-7972379897896621724--
+	 * 7740600242280312886-7758956993010729408redseeds_uid
+	 * @param labels    redseeds_uid4742373623545333076--7815317375816558154-
+	 * 8889712923695259044-9166785999232014514redseeds_uid
 	 */
 	public TalksListWindow(ViewListOfTalksForAConferencePresenter presenter, ResourceBundle labels){
 	
@@ -91,13 +94,35 @@ public class TalksListWindow extends ContentPane implements ActionListener, Wind
 
 	/**
 	 * 
-	 * @param e    redseeds_uid-1004185627691637152-3451726755418304491--
-	 * 8359247792235337459--7912153430258078464redseeds_uid
+	 * @param e    redseeds_uid5714309001002069161--2260241305078338781--
+	 * 8696581387033854711-2453190121124968982redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 	
 		if (e.getActionCommand().equals("_closeButton")) {
 		    presenter.closeCurrentPageAndFinalizeUseCase();
+		}
+	
+		if (e.getActionCommand().equals("showTalksDetailsButtonButton")) {
+		    int row = talksListSelectionModel.getMinSelectedIndex();
+		    if (row != -1) {
+		        long talkID = talksListTableModel.getRow(row).getTalkID();
+		        presenter.setInvokeTalkID(talkID);
+		        presenter.invokeShowTalksDetails();
+		    }
+		}
+	
+		if (e.getActionCommand().equals("addTalkButtonButton")) {
+		    presenter.invokeAddTalk();
+		}
+	
+		if (e.getActionCommand().equals("editTalkButtonButton")) {
+		    int row = talksListSelectionModel.getMinSelectedIndex();
+		    if (row != -1) {
+		        long talkID = talksListTableModel.getRow(row).getTalkID();
+		        presenter.setInvokeTalkID(talkID);
+		        presenter.invokeEditTalk();
+		    }
 		}
 	
 	}
@@ -139,6 +164,27 @@ public class TalksListWindow extends ContentPane implements ActionListener, Wind
 		talksListTable.setLayoutData(gridLayout);
 		grid.add(talksListTable);
 	
+		// *** Invoke button ***
+		showTalksDetailsButtonButton = new Button(labels.getString("TalksListWindow.showTalksDetailsButtonButton"));
+		showTalksDetailsButtonButton.setStyleName("Button.Default");
+		showTalksDetailsButtonButton.setActionCommand("showTalksDetailsButtonButton");
+		showTalksDetailsButtonButton.addActionListener(this);
+		column.add(showTalksDetailsButtonButton);
+	
+		// *** Invoke button ***
+		addTalkButtonButton = new Button(labels.getString("TalksListWindow.addTalkButtonButton"));
+		addTalkButtonButton.setStyleName("Button.Default");
+		addTalkButtonButton.setActionCommand("addTalkButtonButton");
+		addTalkButtonButton.addActionListener(this);
+		column.add(addTalkButtonButton);
+	
+		// *** Invoke button ***
+		editTalkButtonButton = new Button(labels.getString("TalksListWindow.editTalkButtonButton"));
+		editTalkButtonButton.setStyleName("Button.Default");
+		editTalkButtonButton.setActionCommand("editTalkButtonButton");
+		editTalkButtonButton.addActionListener(this);
+		column.add(editTalkButtonButton);
+	
 	}
 
 	private void populateControls(){
@@ -154,8 +200,8 @@ public class TalksListWindow extends ContentPane implements ActionListener, Wind
 
 	/**
 	 * 
-	 * @param e    redseeds_uid8186408860244139734--2380085558642351371--
-	 * 841070659852920978--8292857300085384557redseeds_uid
+	 * @param e    redseeds_uid4215308307625509257-8701542553501301830--
+	 * 3906895759843672716--7396352057797377181redseeds_uid
 	 */
 	public void windowPaneClosing(WindowPaneEvent e){
 

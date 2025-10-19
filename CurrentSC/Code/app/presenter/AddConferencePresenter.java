@@ -5,7 +5,7 @@ import app.dto.ConferenceDetailsDTO;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:56
  */
 public class AddConferencePresenter extends AbstractUseCasePresenter {
 
@@ -35,8 +35,8 @@ public class AddConferencePresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param invokingPresenter    redseeds_uid-3640823790593198577-
-	 * 4065210566713014720--3881803138839001920-758883809777220943redseeds_uid
+	 * @param invokingPresenter    redseeds_uid2083120997158548873-5848310527809931863-
+	 * -1755617896505334980--2422631644755929705redseeds_uid
 	 */
 	public void invoke(AbstractUseCasePresenter invokingPresenter){
 		super.invoke(invokingPresenter);
@@ -45,8 +45,8 @@ public class AddConferencePresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param invocationResult    redseeds_uid7515254477953269653-1572463716129581053--
-	 * 4496838953337841811--3421753301882228350redseeds_uid
+	 * @param invocationResult    redseeds_uid-5035941095811975382--
+	 * 3468010939647353601-2777390986657576004--3391183268723492570redseeds_uid
 	 */
 	public void resumeUseCase(int invocationResult){
 
@@ -54,8 +54,8 @@ public class AddConferencePresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param conferenceDetailsDTO    redseeds_uid2466861309808466536--
-	 * 7203806535544983600-5342700470024232999--8110174545761266743redseeds_uid
+	 * @param conferenceDetailsDTO    redseeds_uid8941381171668115383-
+	 * 8746697375351261928--1452584394689859691--4249234961696314378redseeds_uid
 	 */
 	public void setConferenceDetailsDTO(ConferenceDetailsDTO conferenceDetailsDTO){
 		this.conferenceDetailsDTO = conferenceDetailsDTO;

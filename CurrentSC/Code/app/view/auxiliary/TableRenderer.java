@@ -3,18 +3,18 @@ package app.view.auxiliary;
 import nextapp.echo.app.Component;
 import nextapp.echo.app.Table;
 import nextapp.echo.app.table.TableCellRenderer;
+import java.util.List;
 import nextapp.echo.app.CheckBox;
 import nextapp.echo.app.Insets;
 import nextapp.echo.app.Label;
 import nextapp.echo.app.Panel;
 import java.text.SimpleDateFormat;
 import java.util.Date;
-import java.util.List;
 
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:41
+ * @created 19-paü-2025 02:00:57
  */
 public class TableRenderer implements TableCellRenderer {
 
@@ -28,14 +28,14 @@ public class TableRenderer implements TableCellRenderer {
 
 	/**
 	 * 
-	 * @param table    redseeds_uid-8357888723101783663-1453161318257490551-
-	 * 1181231646717094009-6204545866955235772redseeds_uid
-	 * @param value    redseeds_uid1282657238161257437--3837645959941879410-
-	 * 5028884574030710153-9009343495165296831redseeds_uid
-	 * @param column    redseeds_uid-7896393895925931019-94228612876646365--
-	 * 9219697086737599510--3083971066678905319redseeds_uid
-	 * @param row    redseeds_uid3173958026030166730-282198226219646584--
-	 * 2520278607911576804-2192604541712108396redseeds_uid
+	 * @param table    redseeds_uid310854380853950322-2619150525142627592-
+	 * 4137206320089278698--1939630629728134329redseeds_uid
+	 * @param value    redseeds_uid3444720001037023336-1325635290001400506--
+	 * 4347820492065943054--15960753285497313redseeds_uid
+	 * @param column    redseeds_uid9177582058425511807--4647475309712546962--
+	 * 8463068556595214023--7691092538409229110redseeds_uid
+	 * @param row    redseeds_uid1716594067875256037--924591600798760915-
+	 * 4189501195469842997--4544318574206393498redseeds_uid
 	 */
 	public Component getTableCellRendererComponent(Table table, Object value, int column, int row){
 	

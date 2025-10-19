@@ -6,7 +6,7 @@ import app.dto.ConferenceListItemDTO;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:41
+ * @created 19-paü-2025 02:00:58
  */
 public class ViewConferenceListPresenter extends AbstractUseCasePresenter {
 
@@ -41,8 +41,8 @@ public class ViewConferenceListPresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param invokingPresenter    redseeds_uid-6387985411850177266-
-	 * 5820095400137757854-6537731613583340278--9048645351119371746redseeds_uid
+	 * @param invokingPresenter    redseeds_uid-970850389501308775-9165962199735415786-
+	 * -2054349600055032208--7008596281394040696redseeds_uid
 	 */
 	public void invoke(AbstractUseCasePresenter invokingPresenter){
 		super.invoke(invokingPresenter);
@@ -51,8 +51,8 @@ public class ViewConferenceListPresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param resumeId    redseeds_uid5448934333773016288--5732874456865230641--
-	 * 2408709035184427046-7788767877280296919redseeds_uid
+	 * @param resumeId    redseeds_uid-1966573992385122705-6989284375383065469-
+	 * 8196397363567693997-8503298428501818609redseeds_uid
 	 */
 	public void invokeViewListOfTalksForAConference(int resumeId){
 		viewListOfTalksForAConferencePresenter = (ViewListOfTalksForAConferencePresenter) beanFactory.getBean("viewListOfTalksForAConferencePresenter");
@@ -67,8 +67,8 @@ public class ViewConferenceListPresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param invocationResult    redseeds_uid4071718853973379419-1323408508881777762-
-	 * 4270239279939064321-6947182345399485170redseeds_uid
+	 * @param invocationResult    redseeds_uid3065027586287527529--9100026141013578224-
+	 * -8620821170982986824-846344855843892033redseeds_uid
 	 */
 	public void resumeUseCase(int invocationResult){
 
@@ -76,8 +76,8 @@ public class ViewConferenceListPresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param conferenceListDTO    redseeds_uid5227602828943494052-4473895308232300889-
-	 * 2457263549727353469-6233246621027014678redseeds_uid
+	 * @param conferenceListDTO    redseeds_uid-6299018142849512305--
+	 * 7162759266638728523-7399395876674483768--5941360367192841021redseeds_uid
 	 */
 	public void setConferenceListDTO(List<ConferenceListItemDTO> conferenceListDTO){
 		this.conferenceListDTO = conferenceListDTO;
@@ -85,8 +85,8 @@ public class ViewConferenceListPresenter extends AbstractUseCasePresenter {
 
 	/**
 	 * 
-	 * @param invokeConferenceID    redseeds_uid-5825685833106341153-
-	 * 7013420270446409738--3941116205033229839-6076935680782498909redseeds_uid
+	 * @param invokeConferenceID    redseeds_uid1533690343842596154--
+	 * 4652013958572386706-3244712364547582908-5540421994757058905redseeds_uid
 	 */
 	public void setInvokeConferenceID(Long invokeConferenceID){
 		this.invokeConferenceID = invokeConferenceID;

@@ -9,7 +9,7 @@ import java.util.ArrayList;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:56
  */
 public class ConferenceListTableModel extends AbstractTableModel {
 
@@ -26,8 +26,8 @@ public class ConferenceListTableModel extends AbstractTableModel {
 
 	/**
 	 * 
-	 * @param labels    redseeds_uid8296630599814973019--3605183085892575694--
-	 * 7115631567230411785--5923472509506869230redseeds_uid
+	 * @param labels    redseeds_uid-4685625692023833586--5750033002260119303--
+	 * 7818639836204441125-551205801568749883redseeds_uid
 	 */
 	public ConferenceListTableModel(ResourceBundle labels){
 		this.labels = labels;
@@ -35,8 +35,8 @@ public class ConferenceListTableModel extends AbstractTableModel {
 
 	/**
 	 * 
-	 * @param rows    redseeds_uid-8681028663282311279-924020984070506361--
-	 * 2468490235011049604--5819428352666812085redseeds_uid
+	 * @param rows    redseeds_uid-908366373526538368--7948032747748380015-
+	 * 723169240179862377--1523177281198931076redseeds_uid
 	 */
 	public void addRows(List<ConferenceListItemDTO> rows){
 		this.rows = rows;
@@ -45,8 +45,8 @@ public class ConferenceListTableModel extends AbstractTableModel {
 
 	/**
 	 * 
-	 * @param row    redseeds_uid2872400085580381557-2871163694386450195--
-	 * 3025684261481692681--5834525290537888422redseeds_uid
+	 * @param row    redseeds_uid2135367448043550505--2511692835410241387--
+	 * 3011870943058162711--4577684378423925348redseeds_uid
 	 */
 	public void deleteRow(int row){
 		rows.remove(row);
@@ -59,8 +59,8 @@ public class ConferenceListTableModel extends AbstractTableModel {
 
 	/**
 	 * 
-	 * @param column    redseeds_uid2465235205692204237-1583359739539941030--
-	 * 5568660767002130765-6122741507735188625redseeds_uid
+	 * @param column    redseeds_uid3388705648288401964--3727542767650939783--
+	 * 1471711597835141066-3255909899847607873redseeds_uid
 	 */
 	public String getColumnName(int column){
 		switch (column) {
@@ -73,8 +73,8 @@ public class ConferenceListTableModel extends AbstractTableModel {
 
 	/**
 	 * 
-	 * @param row    redseeds_uid6891583039257389546--4360834748988554444--
-	 * 104716447265633073--6196035622133901254redseeds_uid
+	 * @param row    redseeds_uid-2555073236786474182--7253133087696833115-
+	 * 2161552168664805080-5456239656249540851redseeds_uid
 	 */
 	public ConferenceListItemDTO getRow(int row){
 		return rows.get(row);
@@ -90,10 +90,10 @@ public class ConferenceListTableModel extends AbstractTableModel {
 
 	/**
 	 * 
-	 * @param column    redseeds_uid6009711627708610349-7388133336414926628--
-	 * 6278439047034304252-1151295012010134007redseeds_uid
-	 * @param row    redseeds_uid3395379768931339052-7197708386399927587--
-	 * 414540618761128927-528339964106942349redseeds_uid
+	 * @param column    redseeds_uid2570070281660761521--3274606415741306433-
+	 * 4339839486766760383-8223963365284302795redseeds_uid
+	 * @param row    redseeds_uid-3274094775580255690--1692063926513610091--
+	 * 2191301359183403339--3454046165704188694redseeds_uid
 	 */
 	public Object getValueAt(int column, int row){
 		ConferenceListItemDTO tableRow = rows.get(row);

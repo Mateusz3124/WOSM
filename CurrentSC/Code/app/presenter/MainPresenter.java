@@ -7,7 +7,7 @@ import org.springframework.beans.BeansException;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:41
+ * @created 19-paü-2025 02:00:57
  */
 public class MainPresenter implements BeanFactoryAware {
 
@@ -35,8 +35,8 @@ public class MainPresenter implements BeanFactoryAware {
 
 	/**
 	 * 
-	 * @param beanFactory    redseeds_uid3248432738557321007-6549369506182135149-
-	 * 8303893829911654016-140911141869340582redseeds_uid
+	 * @param beanFactory    redseeds_uid-3264722576997838674-8279351214448687115--
+	 * 304282531880749394-1124292421976672177redseeds_uid
 	 */
 	public void setBeanFactory(BeanFactory beanFactory){
 		this.beanFactory = beanFactory;

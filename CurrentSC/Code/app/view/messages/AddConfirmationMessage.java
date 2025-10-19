@@ -13,7 +13,7 @@ import nextapp.echo.app.Insets;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:56
  */
 public class AddConfirmationMessage extends WindowPane implements ActionListener {
 
@@ -32,8 +32,8 @@ public class AddConfirmationMessage extends WindowPane implements ActionListener
 
 	/**
 	 * 
-	 * @param labels    redseeds_uid2679846845557685689-1419553058694611059-
-	 * 1908026948982140552-2227452900160853253redseeds_uid
+	 * @param labels    redseeds_uid7354841362470451057--3611200360617099220--
+	 * 2987141671920400514-4188764860817307025redseeds_uid
 	 */
 	public AddConfirmationMessage(ResourceBundle labels){
 	
@@ -69,8 +69,8 @@ public class AddConfirmationMessage extends WindowPane implements ActionListener
 
 	/**
 	 * 
-	 * @param e    redseeds_uid863652487323475098-641135071284909003-
-	 * 4902215251547079135--7730199942543464804redseeds_uid
+	 * @param e    redseeds_uid-8827928314744914406-7550805534082978471-
+	 * 5459057870611482072--7038071960857261222redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:notiondiagram="http://notiondiagram/1.0" xmi:id="_Zfib0Kx4EfCrGLSBk_QUlw" type="NotionDiagram" name="show talks details.notiondiagram_diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Node" xmi:id="_aB6JEKx4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_aB6JFKx4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_aB6JFax4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_aB6JFqx4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_aB6JF6x4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_aB6JGKx4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_aB6JEax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_aB6JEqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#2786"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aB6JE6x4EfCrGLSBk_QUlw" x="15" y="110"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_aB6wIKx4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_aB6wJKx4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_aB6wJax4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_aB6wJqx4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_aB6wJ6x4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_aB6wKKx4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_aB6wIax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_aB6wIqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#3397"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aB6wI6x4EfCrGLSBk_QUlw" x="255" y="165"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_aB6wKax4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_aB6wLax4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_aB6wLqx4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_aB6wL6x4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_aB6wMKx4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_aB6wMax4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_aB6wKqx4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_aB6wK6x4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#3413"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aB6wLKx4EfCrGLSBk_QUlw" x="220" y="60"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_lfoJkKx4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_lfoJlKx4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_lfoJlax4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_lfoJlqx4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_lfoJl6x4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_lfoJmKx4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_lfoJkax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_lfoJkqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#488"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lfoJk6x4EfCrGLSBk_QUlw" x="270" y="260"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_o8kxkKx4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_o8kxlKx4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_o8kxlax4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_o8kxlqx4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_o8kxl6x4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_o8kxmKx4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_o8kxkax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_o8kxkqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#510"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_o8kxk6x4EfCrGLSBk_QUlw" x="175" y="335"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_xwHDwKx4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_xwHDxKx4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_xwHDxax4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_xwHDxqx4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_xwHDx6x4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_xwHq0Kx4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_xwHDwax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_xwHDwqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#3439"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xwHDw6x4EfCrGLSBk_QUlw" x="325" y="355"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_zSkVAKx4EfCrGLSBk_QUlw" type="2001">
+    <children xmi:type="notation:DecorationNode" xmi:id="_zSkVBKx4EfCrGLSBk_QUlw" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_zSkVBax4EfCrGLSBk_QUlw" type="5003"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_zSkVBqx4EfCrGLSBk_QUlw" type="7001">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_zSkVB6x4EfCrGLSBk_QUlw"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_zSkVCKx4EfCrGLSBk_QUlw"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_zSkVAax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_zSkVAqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:Notion" href="show talks details.notiondiagram#3455"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zSkVA6x4EfCrGLSBk_QUlw" x="405" y="347"/>
+  </children>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_Zfib0ax4EfCrGLSBk_QUlw"/>
+  <element xmi:type="notiondiagram:NotionDiagram" href="show talks details.notiondiagram#/"/>
+  <edges xmi:type="notation:Edge" xmi:id="_ffi2cKx4EfCrGLSBk_QUlw" type="4003" source="_aB6wIKx4EfCrGLSBk_QUlw" target="_aB6wKax4EfCrGLSBk_QUlw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_ffi2dKx4EfCrGLSBk_QUlw" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_ffi2dax4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_ffi2dqx4EfCrGLSBk_QUlw" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_ffi2d6x4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_ffi2eKx4EfCrGLSBk_QUlw" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_ffi2eax4EfCrGLSBk_QUlw" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_ffi2cax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_ffi2cqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="show talks details.notiondiagram#3436"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ffi2c6x4EfCrGLSBk_QUlw" points="[1, -14, 28, 170]$[74, -159, 101, 25]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ffkroKx4EfCrGLSBk_QUlw" id="(0.4461538461538462,0.175)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_mU6y0Kx4EfCrGLSBk_QUlw" type="4003" source="_aB6wIKx4EfCrGLSBk_QUlw" target="_lfoJkKx4EfCrGLSBk_QUlw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_mU6y1Kx4EfCrGLSBk_QUlw" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_mU6y1ax4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_mU6y1qx4EfCrGLSBk_QUlw" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_mU6y16x4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_mU6y2Kx4EfCrGLSBk_QUlw" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_mU6y2ax4EfCrGLSBk_QUlw" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_mU6y0ax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_mU6y0qx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="show talks details.notiondiagram#3440"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_mU6y06x4EfCrGLSBk_QUlw" points="[3, 40, 0, -228]$[1, 250, -2, -18]"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mU8oAKx4EfCrGLSBk_QUlw" id="(0.475,0.225)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_o8sGUKx4EfCrGLSBk_QUlw" type="4002" source="_o8kxkKx4EfCrGLSBk_QUlw" target="_lfoJkKx4EfCrGLSBk_QUlw">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_o8sGUax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_o8sGUqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:AttributeRelation" href="show talks details.notiondiagram#//@AttributeRelations.0"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_o8sGU6x4EfCrGLSBk_QUlw" points="[0, 0, -580, -560]$[540, 521, -40, -39]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_0qi0kKx4EfCrGLSBk_QUlw" type="4002" source="_xwHDwKx4EfCrGLSBk_QUlw" target="_lfoJkKx4EfCrGLSBk_QUlw">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_0qi0kax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_0qi0kqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:AttributeRelation" href="show talks details.notiondiagram#//@AttributeRelations.1"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_0qi0k6x4EfCrGLSBk_QUlw" points="[0, 0, 50, 170]$[-45, -210, 5, -40]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_0qkpwKx4EfCrGLSBk_QUlw" id="(0.55,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_1oK6cKx4EfCrGLSBk_QUlw" type="4002" source="_zSkVAKx4EfCrGLSBk_QUlw" target="_lfoJkKx4EfCrGLSBk_QUlw">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_1oK6cax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_1oK6cqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:AttributeRelation" href="show talks details.notiondiagram#//@AttributeRelations.2"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1oK6c6x4EfCrGLSBk_QUlw" points="[-75, -48, 215, 140]$[-289, -222, 1, -34]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1oNWsKx4EfCrGLSBk_QUlw" id="(1.0,0.6)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1oNWsax4EfCrGLSBk_QUlw" id="(0.775,0.425)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_2KFUsKx4EfCrGLSBk_QUlw" type="4003" source="_aB6wIKx4EfCrGLSBk_QUlw" target="_xwHDwKx4EfCrGLSBk_QUlw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_2KF7wKx4EfCrGLSBk_QUlw" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_2KF7wax4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_2KF7wqx4EfCrGLSBk_QUlw" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_2KF7w6x4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_2KF7xKx4EfCrGLSBk_QUlw" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_2KF7xax4EfCrGLSBk_QUlw" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_2KFUsax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_2KFUsqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="show talks details.notiondiagram#3465"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_2KFUs6x4EfCrGLSBk_QUlw" points="[10, 48, -66, -340]$[116, 389, 40, 1]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_2KHw8Kx4EfCrGLSBk_QUlw" id="(0.8,0.4)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_2jNmYKx4EfCrGLSBk_QUlw" type="4003" source="_aB6wIKx4EfCrGLSBk_QUlw" target="_zSkVAKx4EfCrGLSBk_QUlw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_2jNmZKx4EfCrGLSBk_QUlw" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_2jNmZax4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_2jNmZqx4EfCrGLSBk_QUlw" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_2jNmZ6x4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_2jNmaKx4EfCrGLSBk_QUlw" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_2jNmaax4EfCrGLSBk_QUlw" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_2jNmYax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_2jNmYqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="show talks details.notiondiagram#3467"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_2jNmY6x4EfCrGLSBk_QUlw" points="[20, 31, -211, -349]$[231, 340, 0, -40]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_2jPbkKx4EfCrGLSBk_QUlw" id="(0.8461538461538461,0.3)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_281AQKx4EfCrGLSBk_QUlw" type="4003" source="_aB6wIKx4EfCrGLSBk_QUlw" target="_o8kxkKx4EfCrGLSBk_QUlw">
+    <children xmi:type="notation:DecorationNode" xmi:id="_281ARKx4EfCrGLSBk_QUlw" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_281ARax4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_281ARqx4EfCrGLSBk_QUlw" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_281AR6x4EfCrGLSBk_QUlw" y="30"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_281ASKx4EfCrGLSBk_QUlw" type="6005">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_281ASax4EfCrGLSBk_QUlw" y="20"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_281AQax4EfCrGLSBk_QUlw"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_281AQqx4EfCrGLSBk_QUlw" fontName="Segoe UI"/>
+    <element xmi:type="notiondiagram:DirectedRelation" href="show talks details.notiondiagram#3469"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_281AQ6x4EfCrGLSBk_QUlw" points="[-22, 40, 153, -300]$[-183, 300, -8, -40]"/>
+  </edges>
+</notation:Diagram>

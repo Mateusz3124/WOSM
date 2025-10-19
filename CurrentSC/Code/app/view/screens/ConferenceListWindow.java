@@ -27,7 +27,7 @@ import java.util.List;
 /**
  * @author HomePC
  * @version 1.0
- * @created 14-paü-2025 21:35:40
+ * @created 19-paü-2025 02:00:56
  */
 public class ConferenceListWindow extends ContentPane implements ActionListener, WindowPaneListener {
 
@@ -54,10 +54,10 @@ public class ConferenceListWindow extends ContentPane implements ActionListener,
 
 	/**
 	 * 
-	 * @param presenter    redseeds_uid-5750560125876866932--712159916830715139-
-	 * 7698088923525366032-2405947863335837197redseeds_uid
-	 * @param labels    redseeds_uid-1215946327273948816-5300180302974184282--
-	 * 5621851891208693714-1151245236289015262redseeds_uid
+	 * @param presenter    redseeds_uid-1993230404534312825--8968452953104877922-
+	 * 768484221165818566-3386972203552199460redseeds_uid
+	 * @param labels    redseeds_uid2706627138841997451-3824555091736815750--
+	 * 6744313540213603984--1636821718006985749redseeds_uid
 	 */
 	public ConferenceListWindow(ViewConferenceListPresenter presenter, ResourceBundle labels){
 	
@@ -92,8 +92,8 @@ public class ConferenceListWindow extends ContentPane implements ActionListener,
 
 	/**
 	 * 
-	 * @param e    redseeds_uid-1638834415032547344-4721170520597653987-
-	 * 7807060943695907441-454990339708775119redseeds_uid
+	 * @param e    redseeds_uid-8925066600208382438--6926678388899110371--
+	 * 7085479947942067732--6077122111336971416redseeds_uid
 	 */
 	public void actionPerformed(ActionEvent e){
 	
@@ -171,8 +171,8 @@ public class ConferenceListWindow extends ContentPane implements ActionListener,
 
 	/**
 	 * 
-	 * @param e    redseeds_uid-5654612700405829444-2266900898996485072--
-	 * 4802515943678965478-7129728266285302247redseeds_uid
+	 * @param e    redseeds_uid-2345043023220025257-729081738121292253--
+	 * 3237009359115604782--1784657361407121126redseeds_uid
 	 */
 	public void windowPaneClosing(WindowPaneEvent e){
 
